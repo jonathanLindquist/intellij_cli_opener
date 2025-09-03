@@ -47,7 +47,7 @@ fi
 gitignore_file="$target_dir/.gitignore"
 if [ -f "$gitignore_file" ]; then
     if ! grep -qx "$log_dir_name/" "$gitignore_file"; then
-        echo "$log_dir_name/" >> "$gitignore_file"
+        echo "\n$log_dir_name/" >> "$gitignore_file"
         echo "Added '$log_dir_name/' to .gitignore"
     fi
 else
